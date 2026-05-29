@@ -1,0 +1,4 @@
+The Global Health Indicators Dashboard is a Power BI dashboard used to analyze and visualize important health-related data across different countries. It presents key indicators such as mortality rates, adult mortality (male and female), deaths due to malaria and tuberculosis, HIV prevalence, public health expenditure, life expectancy at age 60, and immunization rates for DTP and measles.
+
+This dashboard helps compare the health status of different countries and provides insights into healthcare performance. It is useful for identifying trends, understanding disease impact, and supporting decision-making for improving global public health systems.
+![alt text](<Global Health Indicators Dashboard.png.png>)
